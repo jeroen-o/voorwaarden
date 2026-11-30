@@ -12,11 +12,12 @@
   },
   "bron": {
     "uitgelezen_op": "2026-11-30",
-    "volledigheid": "gedeeltelijk",
+    "volledigheid": "volledig",
     "aanlevering": "email_aanbieder",
     "documenten": [
       { "naam": "Correspondentie opvragen voorwaarden/richtlijnen/acceptatiegids + 21 controlevragen en antwoorden", "versie": null, "ingangsdatum": null, "url_of_pad": "README.md" },
-      { "naam": "Overzicht productdocumentatie (polisvoorwaarden per verzekeraar/variant, productkaarten, beroepenlijsten)", "versie": null, "ingangsdatum": null, "url_of_pad": "documentenoverzicht.md" }
+      { "naam": "Overzicht productdocumentatie (polisvoorwaarden per verzekeraar/variant, productkaarten, beroepenlijsten)", "versie": null, "ingangsdatum": null, "url_of_pad": "documentenoverzicht.md" },
+      { "naam": "62 originele polisvoorwaarden-/productkaart-/beroepenlijst-PDF's, rechtstreeks van taf.nl", "versie": null, "ingangsdatum": null, "url_of_pad": "polisvoorwaarden/" }
     ]
   },
   "onderliggende_verzekeraars": ["BNP Paribas Cardif", "Chubb Life", "iptiQ", "Quantum Leben", "Zurich Euro-Life", "Squarelife Insurance AG (vanaf dec. 2026, Inkomensbeschermer)"],
@@ -70,5 +71,5 @@
     { "onderwerp": "Beroepenlijst", "regel": "Bepaalt of/met welke beperking beroepsarbeidsongeschiktheid voor een beroep wordt geaccepteerd; wijzigt de claimbeoordeling in de polisvoorwaarden niet." },
     { "onderwerp": "Tarieven", "regel": "Dynamisch berekend op basis van klant-/product-/dekkingsgegevens; geen apart statisch premieblad — Premium Calculator/rekensoftware is leidend." }
   ],
-  "documenten_links": ["README.md", "documentenoverzicht.md"]
+  "documenten_links": ["README.md", "documentenoverzicht.md", "polisvoorwaarden/"]
 }
