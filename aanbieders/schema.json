@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jeroen-o.github.io/voorwaarden/aanbieders/schema.json",
+  "title": "Aanbieder-voorwaarden (voorwaarden-vergelijker Blinqx V&H)",
+  "description": "Structuur voor data.json per aanbieder, bedoeld als machine-leesbare basis voor een toekomstige API. De markdown/PDF in dezelfde map blijft de juridische bron; dit JSON-bestand is een afgeleide, gestructureerde extractie van de belangrijkste feiten/cijfers daaruit en is zelf GEEN voorwaardendocument.",
+  "type": "object",
+  "required": ["aanbieder", "slug", "categorie", "bron"],
+  "properties": {
+    "aanbieder": { "type": "string", "description": "Weergavenaam van de aanbieder." },
+    "slug": { "type": "string", "description": "Mapnaam / identifier, bijv. 'orange-credit'." },
+    "categorie": {
+      "type": "array",
+      "items": { "enum": ["hypotheken", "orv", "woonlastenbeschermer", "inkomensverzekering", "bankgarantie"] },
+      "description": "Eén of meer productcategorieën die deze aanbieder voert."
+    },
+    "product": { "type": "string", "description": "Specifieke productnaam, indien van toepassing (bijv. 'Woonboot Hypotheek')." },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "bedrijfsnaam": { "type": "string" },
+        "adres": { "type": "string" },
+        "kvk": { "type": "string" },
+        "afm_vergunning": { "type": "string" },
+        "kifid": { "type": "string" },
+        "website": { "type": "string", "format": "uri" },
+        "contactpersoon": { "type": "string" },
+        "email": { "type": "string" }
+      }
+    },
+    "bron": {
+      "type": "object",
+      "required": ["uitgelezen_op", "volledigheid", "documenten"],
+      "properties": {
+        "uitgelezen_op": { "type": "string", "format": "date", "description": "Datum waarop dit document/deze pagina is opgehaald/uitgelezen." },
+        "volledigheid": { "enum": ["volledig", "samenvatting", "gedeeltelijk"], "description": "Is de brontekst woordelijk/compleet verwerkt, of (deels) samengevat?" },
+        "aanlevering": { "enum": ["email_aanbieder", "webpagina_aanbieder", "werkdocument_intern", "webonderzoek_derden"], "description": "Hoe is deze data verkregen?" },
+        "documenten": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "naam": { "type": "string" },
+              "versie": { "type": "string" },
+              "ingangsdatum": { "type": "string", "format": "date" },
+              "url_of_pad": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "rentetarieven": {
+      "type": "object",
+      "properties": {
+        "geldig_vanaf": { "type": "string", "format": "date" },
+        "tabel": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "aflosvorm": { "enum": ["annuitair_lineair", "aflossingsvrij", "overbrugging"] },
+              "rentevaste_periode": { "type": "string", "description": "bijv. 'kwartaalvariabel', '1 jaar', '20 jaar'" },
+              "nhg_pct": { "type": ["number", "null"] },
+              "tm70_pct": { "type": ["number", "null"] },
+              "pct70_90": { "type": ["number", "null"] },
+              "gt90_pct": { "type": ["number", "null"] }
+            }
+          }
+        },
+        "opslagen": { "type": "array", "items": { "type": "object", "properties": { "omschrijving": {"type":"string"}, "opslag_pct": {"type":"number"} } } },
+        "kortingen": { "type": "array", "items": { "type": "object", "properties": { "omschrijving": {"type":"string"}, "korting_pct": {"type":"number"} } } }
+      }
+    },
+    "acceptatie": {
+      "type": "object",
+      "description": "Kernfeiten/cijfers per onderwerp, vrije sleutels toegestaan (bijv. looptijd, ltv, hoofdsom, boetevrij_aflossen, verhuisregeling, bkr, nhg).",
+      "additionalProperties": true
+    },
+    "criteria": {
+      "type": "array",
+      "description": "Vangnet voor losse regels die niet in het vaste schema passen.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "onderwerp": { "type": "string" },
+          "regel": { "type": "string" }
+        }
+      }
+    },
+    "documenten_links": {
+      "type": "array",
+      "description": "Relatieve paden naar de volledige markdown/PDF-bronnen in dezelfde map.",
+      "items": { "type": "string" }
+    }
+  }
+}

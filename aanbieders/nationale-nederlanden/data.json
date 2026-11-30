@@ -1,0 +1,79 @@
+{
+  "aanbieder": "Nationale-Nederlanden",
+  "slug": "nationale-nederlanden",
+  "categorie": ["hypotheken"],
+  "product": "NN Hypotheken",
+  "contact": {
+    "bedrijfsnaam": "Nationale-Nederlanden Bank N.V.",
+    "website": "https://www.nn.nl"
+  },
+  "bron": {
+    "uitgelezen_op": "2026-11-10",
+    "volledigheid": "volledig",
+    "aanlevering": "webpagina_aanbieder",
+    "documenten": [
+      { "naam": "Acceptatiebeleid Hypotheken", "versie": null, "ingangsdatum": null, "url_of_pad": "https://adviseur.nn.nl/hypotheken/informatie/acceptatiebeleid-hypotheken" },
+      { "naam": "Beheerbeleid Hypotheken", "versie": null, "ingangsdatum": null, "url_of_pad": "https://adviseur.nn.nl/hypotheken/informatie/beheerbeleid-hypotheken" }
+    ]
+  },
+  "acceptatie": {
+    "rentevoorstel": { "rentegarantie_bestaande_bouw_weken": 6, "rentegarantie_nieuwbouw_weken": 12, "documenttermijn_weken": 20 },
+    "hypotheekofferte": { "geldigheid_bestaande_bouw_maanden": 9, "geldigheid_nieuwbouw_maanden": 12, "acceptatietermijn_dagen": 14 },
+    "annuleringskosten_pct_hoofdsom": 1.0,
+    "aanvrager": { "max_aantal": 2, "min_leeftijd_jaar": 18 },
+    "koopsom": { "min_eur": 90000 },
+    "max_hypotheek_verhuurhypotheek_eur_per_woning": 500000,
+    "verhuurhypotheek": {
+      "max_ltv_pct": 70,
+      "min_waarde_eur": 90000,
+      "min_verhoging_eur": 10000,
+      "max_aantal_verhuurde_woningen": 4,
+      "huuropslag_factor_verhuurd": 1.5,
+      "kostenafslag_verhuurd_pct": 15,
+      "kostenafslag_niet_verhuurd_pct": 60,
+      "factor_aow_leeftijd": 1.2
+    },
+    "boetevrij_aflossen": {
+      "pct_per_jaar_standaard": 10,
+      "varianten": ["20% bij sommige klanten", "max. vergoeding 3% bij sommige klanten"],
+      "geen_vergoeding_bij": ["aflossen binnen 3 maanden voor renteherziening/einddatum", "aflossen met verpande spaarverzekering/geblokkeerde bankspaarrekening", "binnen 12 maanden na overlijden schuldenaar", "overwaarde uit verkoop oude woning (binnen ~4 weken)"]
+    },
+    "ontslag_hoofdelijke_aansprakelijkheid": { "kosten_eur": 250, "proces": "Hypotheek aanpassen en OHA (adviseur.nn.nl)" },
+    "rente_tussentijds_wijzigen": { "administratiekosten_eur": 250 },
+    "max_aflossingsvrij_pct_marktwaarde": 50,
+    "max_box3_pct": 50,
+    "bouw_duurzaamheidsdepot": { "looptijd_nieuwbouw_maanden": 24, "looptijd_verbouw_maanden": 12, "automatische_verlenging_maanden": 12 },
+    "bankspaarhypotheek": {
+      "producten": ["NN BankSpaar Plus Hypotheek", "NN Variant Bankspaar Hypotheek"],
+      "bandbreedte_eis": "1:10",
+      "kapitaalvrijstelling_2024_eur": 202000,
+      "bonus_pct_doelkapitaal": 2.5,
+      "bonus_momenten_jaar": [11, 16, 21, 30],
+      "fiscale_tijdsklemmen_vervallen_per": "2017-04-01"
+    },
+    "nhg": {
+      "gedeeltelijk_mogelijk": false,
+      "wachttermijn_verhoging_zonder_nhg_na_eerste_hypotheek_maanden": 6,
+      "min_verhoging_eur": 10000,
+      "arbeidsmarktscan_toegestaan": false,
+      "pgb_telt_mee": false,
+      "wga_telt_mee_met_nhg": false,
+      "min_koopsom_eur": 90000,
+      "aankoop_woonboot_mogelijk": false,
+      "senioren_verhuisregeling_min_rentevaste_periode_jaar_aflossingsvrij_deel": 20
+    }
+  },
+  "criteria": [
+    { "onderwerp": "Scheiding van tafel en bed", "regel": "Wordt door NN niet gelijkgesteld aan echtscheiding; niet acceptabel." },
+    { "onderwerp": "Betaalpauze", "regel": "Afdeling Intensief Beheer kan tijdelijk rente/aflossing opschorten (Betaalpauze op maat)." },
+    { "onderwerp": "Tijdelijke verhuur", "regel": "Alleen toegestaan via Leegstandwet, diplomatenclausule, of (bestaande) Verhuurhypotheek." },
+    { "onderwerp": "Aardbevingsschade Groningen", "regel": "Drie opties: herstel/versterking, sloop+herbouw zelfde plek, sloop+herbouw andere plek; subsidie via NCG/SNN." }
+  ],
+  "documenten_links": [
+    "README.md",
+    "acceptatiegids-hypotheken.md",
+    "beheergids-hypotheken.md",
+    "tools.md",
+    "woonnu-downloads.md"
+  ]
+}

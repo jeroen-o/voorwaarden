@@ -1,0 +1,113 @@
+{
+  "aanbieder": "Orange Credit",
+  "slug": "orange-credit",
+  "categorie": ["hypotheken"],
+  "product": "Woonboot Hypotheek",
+  "contact": {
+    "bedrijfsnaam": "Orange Credit Hypotheken B.V.",
+    "adres": "Dr. Hub van Doorneweg 195, 5026 RE Tilburg",
+    "kvk": "65059816",
+    "afm_vergunning": "12044155",
+    "kifid": "300.016439",
+    "bkr_aansluitnummer": "2179320",
+    "hdn_aansluitnummer": "326102",
+    "website": "https://www.orangecredit.nl",
+    "contactpersoon": "Harrie-Jan van Nunen MFP (Directeur)",
+    "email": "harrie-jan@orangecredit.nl"
+  },
+  "bron": {
+    "uitgelezen_op": "2026-11-09",
+    "volledigheid": "volledig",
+    "aanlevering": "email_aanbieder",
+    "documenten": [
+      { "naam": "Rentelijst Woonboothypotheek", "versie": null, "ingangsdatum": "2026-11-05", "url_of_pad": "Rentelijst_05-11-2026.pdf" },
+      { "naam": "Acceptatiegids Woonboot Hypotheek", "versie": "2026.02", "ingangsdatum": "2026-07-01", "url_of_pad": "Acceptatiegids_v2026.2.pdf" },
+      { "naam": "Leningsvoorwaarden Woonboot Hypotheek", "versie": "juli 2026", "ingangsdatum": "2026-07-01", "url_of_pad": "Leningsvoorwaarden_juli_2026.pdf" }
+    ]
+  },
+  "rentetarieven": {
+    "geldig_vanaf": "2026-11-05",
+    "tabel": [
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "kwartaalvariabel", "nhg_pct": 4.10, "tm70_pct": 4.35, "pct70_90": 4.55, "gt90_pct": 4.55 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "1 jaar", "nhg_pct": 4.60, "tm70_pct": 4.85, "pct70_90": 5.05, "gt90_pct": 5.05 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "3 jaar", "nhg_pct": 4.65, "tm70_pct": 4.90, "pct70_90": 5.10, "gt90_pct": 5.10 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "5 jaar", "nhg_pct": 4.65, "tm70_pct": 4.90, "pct70_90": 5.10, "gt90_pct": 5.10 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "6 jaar", "nhg_pct": 4.75, "tm70_pct": 5.00, "pct70_90": 5.20, "gt90_pct": 5.20 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "7 jaar", "nhg_pct": 4.75, "tm70_pct": 5.00, "pct70_90": 5.20, "gt90_pct": 5.20 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "10 jaar", "nhg_pct": 4.75, "tm70_pct": 5.00, "pct70_90": 5.20, "gt90_pct": 5.20 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "15 jaar", "nhg_pct": 5.00, "tm70_pct": 5.25, "pct70_90": 5.45, "gt90_pct": 5.45 },
+      { "aflosvorm": "annuitair_lineair", "rentevaste_periode": "20 jaar", "nhg_pct": 5.00, "tm70_pct": 5.25, "pct70_90": 5.45, "gt90_pct": 5.45 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "kwartaalvariabel", "nhg_pct": 4.45, "tm70_pct": 4.70, "pct70_90": 4.90, "gt90_pct": 4.90 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "1 jaar", "nhg_pct": 4.95, "tm70_pct": 5.20, "pct70_90": 5.40, "gt90_pct": 5.40 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "3 jaar", "nhg_pct": 5.00, "tm70_pct": 5.25, "pct70_90": 5.45, "gt90_pct": 5.45 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "5 jaar", "nhg_pct": 5.00, "tm70_pct": 5.25, "pct70_90": 5.45, "gt90_pct": 5.45 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "6 jaar", "nhg_pct": 5.10, "tm70_pct": 5.35, "pct70_90": 5.55, "gt90_pct": 5.55 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "7 jaar", "nhg_pct": 5.10, "tm70_pct": 5.35, "pct70_90": 5.55, "gt90_pct": 5.55 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "10 jaar", "nhg_pct": 5.10, "tm70_pct": 5.35, "pct70_90": 5.55, "gt90_pct": 5.55 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "15 jaar", "nhg_pct": 5.35, "tm70_pct": 5.60, "pct70_90": 5.80, "gt90_pct": 5.80 },
+      { "aflosvorm": "aflossingsvrij", "rentevaste_periode": "20 jaar", "nhg_pct": 5.35, "tm70_pct": 5.60, "pct70_90": 5.80, "gt90_pct": 5.80 },
+      { "aflosvorm": "overbrugging", "rentevaste_periode": "kwartaalvariabel", "nhg_pct": null, "tm70_pct": 4.90, "pct70_90": null, "gt90_pct": null }
+    ],
+    "opslagen": [
+      { "omschrijving": "stalen casco (gehele looptijd)", "opslag_pct": 0.05 },
+      { "omschrijving": "3-2-1-methode ondernemer (1e rentevaste periode)", "opslag_pct": 0.30 },
+      { "omschrijving": "startend ondernemer zonder NHG (1e rentevaste periode)", "opslag_pct": 0.30 }
+    ],
+    "kortingen": [
+      { "omschrijving": "energielabel A of nieuwbouwboot (vaste rente, resterende rentevaste periode)", "korting_pct": 0.15 }
+    ]
+  },
+  "acceptatie": {
+    "looptijd": { "min_jaar": 5, "max_jaar": 30, "bij_verhuisregeling_min_jaar": null },
+    "hoofdsom": { "min_eerste_hypotheek_eur": 50000, "min_verhoging_eur": 10000, "max_eur": 1000000 },
+    "marktwaarde": { "min_eur": 100000 },
+    "ltv": {
+      "met_nhg_pct": 100,
+      "zonder_nhg_groter_dan_40_ligplaatsen_pct": 90,
+      "zonder_nhg_minder_dan_40_ligplaatsen_pct": 80,
+      "maatwerk_mogelijk_tot_pct": 90
+    },
+    "max_aflossingsvrij_pct_marktwaarde": 25,
+    "max_aflossingsvrij_fiscaal_overgangsrecht_pct": 50,
+    "boetevrij_aflossen": {
+      "pct_per_jaar_van_oorspronkelijke_hoofdsom": 10,
+      "onbeperkt_bij": ["eigen middelen", "overlijden (binnen 12 maanden)", "verkoop", "verplichte aflossing bij ontslag hoofdelijke aansprakelijkheid", "restant bouwdepot", "datum renteherziening"]
+    },
+    "verhuisregeling": {
+      "min_resterende_rentevaste_periode_jaar": 1,
+      "max_termijn_oude_lening_afgelost_maanden": 6
+    },
+    "overbruggingslening": {
+      "looptijd_bestaand_maanden": 12,
+      "looptijd_nieuwbouw_maanden": 24,
+      "verlenging_bestaand_maanden": 12,
+      "verlenging_nieuwbouw_maanden": 6,
+      "afsluitkosten_eur": 500,
+      "max_pct_woning_verkocht": 90,
+      "max_pct_woonboot_verkocht": 85,
+      "max_getaxeerde_waarde_woonboot_eur": 750000
+    },
+    "bouwdepot": { "min_bedrag_eur": 5000, "max_looptijd_maanden": 18, "verlenging_maanden": 6 },
+    "annuleringskosten_pct_hoofdsom": 1.0,
+    "nhg": { "mogelijk_vanaf": "2026-08" },
+    "bkr": { "niet_mogelijk_bij": ["achterstandscodering", "cijfercode 1-5", "lopende/afgelopen schuldregeling (SK/SH/SR)", "codering op hypotheek (HY)", "restschuld (RN/RH)", "RO- of ZO-registratie"] },
+    "max_eigenaren": 2,
+    "fraudebeleid": { "aangesloten_bij": "Stichting Fraudebestrijding Hypotheken (SFH)" }
+  },
+  "criteria": [
+    { "onderwerp": "Doelgroep", "regel": "Consumenten met een woonboot met vaste ligplaats als hoofdverblijf, of die willen aankopen." },
+    { "onderwerp": "Beheer/incasso", "regel": "Dagelijks beheer door Stater; bij achterstand >30 dagen contact via Flanderijn." },
+    { "onderwerp": "ORV", "regel": "Niet verplicht; vrijwillige polis niet verpandbaar aan Orange Credit." },
+    { "onderwerp": "Woonbootverzekering", "regel": "Verplicht (storm/zink/brand/ontploffing/blikseminslag); bij stalen casco periodieke keuring verplicht." },
+    { "onderwerp": "Taxatierapport", "regel": "Verplicht, door shortlist-taxateur, max. 6 maanden oud, marktwaarde splitsing boot/ligplaats." }
+  ],
+  "documenten_links": [
+    "README.md",
+    "rentetarieven.md",
+    "acceptatiegids.md",
+    "leningsvoorwaarden.md",
+    "Rentelijst_05-11-2026.pdf",
+    "Acceptatiegids_v2026.2.pdf",
+    "Leningsvoorwaarden_juli_2026.pdf"
+  ]
+}

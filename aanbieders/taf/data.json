@@ -1,0 +1,74 @@
+{
+  "aanbieder": "TAF",
+  "slug": "taf",
+  "categorie": ["orv", "woonlastenbeschermer", "inkomensverzekering"],
+  "product": "ORV, Maandlastbeschermer, Inkomensbeschermer, AOV (via meerdere onderliggende verzekeraars)",
+  "contact": {
+    "bedrijfsnaam": "TAF B.V.",
+    "contactpersoon": "Jeroen van Lierop (Productmanager)",
+    "email": "j.vanlierop@taf.nl",
+    "telefoon": "040-7073890",
+    "website": "https://www.taf.nl"
+  },
+  "bron": {
+    "uitgelezen_op": "2026-11-30",
+    "volledigheid": "gedeeltelijk",
+    "aanlevering": "email_aanbieder",
+    "documenten": [
+      { "naam": "Correspondentie opvragen voorwaarden/richtlijnen/acceptatiegids + 21 controlevragen en antwoorden", "versie": null, "ingangsdatum": null, "url_of_pad": "README.md" },
+      { "naam": "Overzicht productdocumentatie (polisvoorwaarden per verzekeraar/variant, productkaarten, beroepenlijsten)", "versie": null, "ingangsdatum": null, "url_of_pad": "documentenoverzicht.md" }
+    ]
+  },
+  "onderliggende_verzekeraars": ["BNP Paribas Cardif", "Chubb Life", "iptiQ", "Quantum Leben", "Zurich Euro-Life", "Squarelife Insurance AG (vanaf dec. 2026, Inkomensbeschermer)"],
+  "acceptatie": {
+    "maandlastbeschermer": {
+      "max_aanvangsleeftijd_jaar": 62,
+      "max_eindleeftijd_jaar": 70,
+      "uitkeringsgrens_pct_arbeidsongeschiktheid": 35,
+      "uitkeringsgrens_type": "gelijk aan of meer dan",
+      "premiebetaling_stopt_voor_einddatum_maanden": [6, 12, 24],
+      "verhuizen_invloed_op_uitkering": false
+    },
+    "inkomensbeschermer": {
+      "min_verzekerd_pct_vanaf_tweede_ziektejaar": 75,
+      "min_verzekerd_pct_vanaf_1_dec_2026_nieuwe_versie": 70,
+      "jaarlijkse_inkomenscheck": true,
+      "wia_relevant_na_ziekteweken": 104
+    },
+    "premievrijstelling_bij_arbeidsongeschiktheid": {
+      "van_toepassing_op": ["actuele Personal-varianten", "actuele Special-varianten", "Chubb", "iptiQ", "Quantum Leben"],
+      "staffel": "45% tot 80% AO: pro rata; 80% of meer AO: 100% premievrijstelling",
+      "bij_precies_80_pct": "100% premievrijstelling"
+    },
+    "goedgezekerd_aov": {
+      "verhoging_zonder_gezondheidsvragen_termijn_maanden": 3,
+      "voorwaarde": "niet (gedeeltelijk) arbeidsongeschikt geweest in de laatste 3 maanden voorafgaand aan het verzoek"
+    },
+    "basisgezekerd_aov": { "regulier_nog_actief_aangeboden": false, "alleen_als": "alternatief bij specifieke AOV-aanvragen zonder andere oplossing" },
+    "maandlastbeschermer_zelfstandige": {
+      "eerste_jaar_criterium": "beroepsarbeidsongeschiktheid",
+      "vanaf_jaar_2_criterium": "passende arbeid"
+    },
+    "zurich_special_verkorte_premieduur": {
+      "looptijd_korter_dan_15_jaar": "premieduur 5 jaar korter dan looptijd",
+      "looptijd_precies_15_jaar": "premieduur met 1/3 verminderd",
+      "looptijd_langer_dan_15_jaar": "zelfde systematiek"
+    }
+  },
+  "api": {
+    "premium_calculator": { "versie": "0.9.12.0", "authenticatie": "geen (open)", "productie_url_direct_beschikbaar": true },
+    "application_form_validator": { "versie": "1.0.12", "ondersteunde_producten": ["ORV", "GoedGezekerd", "InkomenZeker", "BasisGezekerd"], "niet_ondersteund": ["Maandlastbeschermer", "Inkomensbeschermer", "Hypotheekbeschermer (apart aan te vragen, zelfde route met andere variabelen volgens TAF)"], "productie_url": "pas na geslaagde testimplementatie" },
+    "documentatie_api_voor_polisvoorwaarden": false,
+    "contactpersoon_technische_aansluiting": "Milan Akavia"
+  },
+  "wijzigingen_2027": [
+    { "omschrijving": "Nieuwe TAF Inkomensbeschermer met Squarelife Insurance AG (herverzekeraar Hannover Re)", "ingangsdatum": "2026-12-01" },
+    { "omschrijving": "Beëindiging nieuwe productie Inkomensbeschermer via iptiQ", "ingangsdatum": "2026-12-01" },
+    { "omschrijving": "Nieuwe BNP ORV-tarieven (Personal/Special/Woongarant)", "ingangsdatum": null }
+  ],
+  "criteria": [
+    { "onderwerp": "Beroepenlijst", "regel": "Bepaalt of/met welke beperking beroepsarbeidsongeschiktheid voor een beroep wordt geaccepteerd; wijzigt de claimbeoordeling in de polisvoorwaarden niet." },
+    { "onderwerp": "Tarieven", "regel": "Dynamisch berekend op basis van klant-/product-/dekkingsgegevens; geen apart statisch premieblad — Premium Calculator/rekensoftware is leidend." }
+  ],
+  "documenten_links": ["README.md", "documentenoverzicht.md"]
+}

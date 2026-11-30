@@ -1,0 +1,9 @@
+{
+  "$comment": "Index van alle aanbieders-mappen met gestructureerde data.json, als basis voor een toekomstige API. Zie schema.json voor het datamodel per aanbieder.",
+  "bijgewerkt_op": "2026-11-30",
+  "aanbieders": [
+    { "slug": "nationale-nederlanden", "naam": "Nationale-Nederlanden", "categorie": ["hypotheken"], "pad": "nationale-nederlanden/data.json" },
+    { "slug": "orange-credit", "naam": "Orange Credit", "categorie": ["hypotheken"], "pad": "orange-credit/data.json" },
+    { "slug": "taf", "naam": "TAF", "categorie": ["orv", "woonlastenbeschermer", "inkomensverzekering"], "pad": "taf/data.json" }
+  ]
+}
